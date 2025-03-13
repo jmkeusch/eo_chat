@@ -18,6 +18,7 @@ import { Markdown } from './markdown';
 import { MessageActions } from './message-actions';
 import { PreviewAttachment } from './preview-attachment';
 import { Weather } from './weather';
+import { SearchResults } from './search-results';
 import equal from 'fast-deep-equal';
 import { cn } from '@/lib/utils';
 import { Button } from './ui/button';
@@ -149,6 +150,8 @@ const PurePreviewMessage = ({
                       <div key={toolCallId}>
                         {toolName === 'getWeather' ? (
                           <Weather weatherAtLocation={result} />
+                        ) : toolName === 'getSearchResults' ? (
+                          <SearchResults searchResponse={result} />
                         ) : toolName === 'createDocument' ? (
                           <DocumentPreview
                             isReadonly={isReadonly}
@@ -176,11 +179,24 @@ const PurePreviewMessage = ({
                     <div
                       key={toolCallId}
                       className={cx({
-                        skeleton: ['getWeather'].includes(toolName),
+                        skeleton: ['getWeather', 'getSearchResults'].includes(toolName),
                       })}
                     >
                       {toolName === 'getWeather' ? (
                         <Weather />
+                      ) : toolName === 'getSearchResults' ? (
+                        <div className="flex flex-col gap-4 max-w-[600px] skeleton-bg rounded-2xl p-4">
+                          <div className="h-5 w-40 rounded-full skeleton-div"></div>
+                          {[1, 2, 3].map((i) => (
+                            <div key={i} className="flex flex-col gap-2 rounded-2xl p-4 bg-blue-50 border border-blue-100">
+                              <div className="flex justify-between">
+                                <div className="h-6 w-44 rounded-full skeleton-div"></div>
+                                <div className="h-5 w-16 rounded-full skeleton-div"></div>
+                              </div>
+                              <div className="h-10 w-full rounded-md skeleton-div"></div>
+                            </div>
+                          ))}
+                        </div>
                       ) : toolName === 'createDocument' ? (
                         <DocumentPreview isReadonly={isReadonly} args={args} />
                       ) : toolName === 'updateDocument' ? (
