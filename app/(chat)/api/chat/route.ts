@@ -6,7 +6,7 @@ import {
 } from 'ai';
 
 import { auth } from '@/app/(auth)/auth';
-import { myProvider } from '@/lib/ai/models';
+import { myProvider } from '@/lib/ai/server-models';
 import { systemPrompt } from '@/lib/ai/prompts';
 import {
   deleteChatById,

@@ -1,0 +1,5 @@
+   ▲ Next.js 15.0.3-canary.2
+   - Environments: .env.local, .env
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: Unable to snapshot resolve dependencies
