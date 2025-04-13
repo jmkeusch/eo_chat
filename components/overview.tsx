@@ -20,7 +20,7 @@ export const Overview = () => {
           <MessageIcon size={32} />
         </p>
         <p>
-          Welcome to EY GPS's QualChat AI-powered search tool.
+          Welcome to EY GPS&apos;s QualChat AI-powered search tool.
         </p>
         <p>
         Enter a prompt below to describe contract qualifications you are looking for.
