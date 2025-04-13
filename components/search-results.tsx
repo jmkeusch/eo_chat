@@ -60,7 +60,7 @@ export function SearchResults({
   return (
     <div className="flex flex-col gap-4 max-w-[650px]">
       <div className="text-sm text-gray-500">
-        Showing top {displayResults.length} results for "{searchResponse.query}" (from {searchResponse.total} total matches)
+        Showing top {displayResults.length} results for &quot;{searchResponse.query}&quot; (from {searchResponse.total} total matches)
       </div>
       
       {displayResults.map((result) => (
