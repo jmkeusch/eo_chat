@@ -16,24 +16,24 @@ interface SuggestedActionsProps {
 function PureSuggestedActions({ chatId, append }: SuggestedActionsProps) {
   const suggestedActions = [
     {
-      title: 'What are the advantages',
-      label: 'of using Next.js?',
-      action: 'What are the advantages of using Next.js?',
+      title: 'What are the key',
+      label: 'qualifications for government contracts?',
+      action: 'What are the key qualifications for government contracts?',
     },
     {
-      title: 'Write code to',
-      label: `demonstrate djikstra's algorithm`,
-      action: `Write code to demonstrate djikstra's algorithm`,
+      title: 'Show me examples of',
+      label: 'successful past performance',
+      action: 'Show me examples of successful past performance in government contracts',
     },
     {
-      title: 'Help me write an essay',
-      label: `about silicon valley`,
-      action: `Help me write an essay about silicon valley`,
+      title: 'What are the requirements',
+      label: 'for small business certifications?',
+      action: 'What are the requirements for small business certifications?',
     },
     {
-      title: 'What is the weather',
-      label: 'in San Francisco?',
-      action: 'What is the weather in San Francisco?',
+      title: 'How do I demonstrate',
+      label: 'technical capability?',
+      action: 'How do I demonstrate technical capability in a proposal?',
     },
   ];
 

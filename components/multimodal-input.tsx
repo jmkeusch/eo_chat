@@ -232,7 +232,7 @@ function PureMultimodalInput({
 
       <Textarea
         ref={textareaRef}
-        placeholder="Send a message..."
+        placeholder="Enter a prompt..."
         value={input}
         onChange={handleInput}
         className={cx(
